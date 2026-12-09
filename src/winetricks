@@ -12951,7 +12951,6 @@ load_game_launcher_dependencies()
     w_call vcrun2010
     w_call vcrun2012
     w_call vcrun2013
-    w_call vcrun2015
     w_call vcrun2026
 }
 
